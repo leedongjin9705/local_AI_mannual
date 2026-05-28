@@ -12,8 +12,6 @@ pip install psycopg2-binary -- db와 연결을 위함
 import psycopg2
 from sentence_transformers import SentenceTransformer
 
-print("AI 모델을 불러오는 중입니다... (최초 1회는 다운로드가 진행됩니다)")
-# 한국어 처리에 탁월한 768차원 오픈소스 모델
 model = SentenceTransformer('jhgan/ko-sroberta-multitask')
 
 # 100번 서버에 있다면 아래 설정. 없으면 ssh 커널링
